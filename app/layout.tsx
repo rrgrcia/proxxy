@@ -1,5 +1,18 @@
 import type { Metadata } from 'next';
+import { Lato, Cormorant_Garamond } from 'next/font/google';
 import './globals.css';
+
+const lato = Lato({
+  subsets: ['latin'],
+  weight: ['300', '400', '700', '900'],
+  variable: '--font-lato',
+});
+
+const cormorantGaramond = Cormorant_Garamond({
+  subsets: ['latin'],
+  weight: ['300', '400', '500', '600', '700'],
+  variable: '--font-cormorant-garamond',
+});
 
 export const metadata: Metadata = {
   title: 'Proxxy - Your Executive Multiplier | Letting Leaders Lead',
@@ -39,7 +52,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body className={`${lato.variable} ${cormorantGaramond.variable} font-sans`}>
+        {children}
+      </body>
     </html>
   );
 }

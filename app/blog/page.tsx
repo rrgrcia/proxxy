@@ -9,8 +9,6 @@ import Footer from '@/components/Footer';
 import ScrollToTop from '@/components/ScrollToTop';
 import { blogPosts, categories } from '@/lib/blogData';
 
-// Note: You need to copy all 155 posts from src/react-app/pages/Blog.tsx (lines 16-1567) to lib/blogData.ts
-
 export default function Blog() {
   const [searchQuery, setSearchQuery] = useState('');
 

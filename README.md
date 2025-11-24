@@ -80,5 +80,5 @@ This project is ready to deploy on Vercel:
 
 ## Notes
 
-- Blog posts data is currently truncated in `lib/blogData.ts`. Copy the full array from the original `src/react-app/pages/Blog.tsx` file.
+- All blog posts data is stored in `lib/blogData.ts`.
 - All images are currently using external URLs. Consider optimizing and hosting them locally for better performance.
